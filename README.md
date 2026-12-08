@@ -1,0 +1,2 @@
+# Circular Futures Lab 2035
+Site estático. Envie todos os arquivos desta pasta para a raiz do repositório GitHub. Na Vercel use preset Other, sem build, output directory `.`. As cinco novas ilustrações e o logo fornecido estão embutidos em art.js. Não requer banco de dados. XP somente durante a sessão. Os módulos anteriores permanecem disponíveis. Cenário territorial fictício. Práticas físicas exigem supervisão.
